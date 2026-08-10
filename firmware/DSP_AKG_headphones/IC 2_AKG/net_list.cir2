@@ -1,0 +1,27 @@
+0 ICSigma100In1 O_C0_A0_P1_out Link4 O_C0_A0_P2_out Link5
+1 CrossoverFilter3WayAlgDP1 I_C183_A0_P1_in Link4 O_C183_A0_P2_out Link24 O_C183_A0_P3_out Link22 O_C183_A0_P4_out Link33
+2 CrossoverFilter3WayAlgDP2 I_C204_A0_P1_in Link5 O_C204_A0_P2_out Link26 O_C204_A0_P3_out Link25 O_C204_A0_P4_out Link31
+3 CrossoverFilter2WayAlgDP2 I_C38_A0_P1_in Link22 O_C38_A0_P2_out Link16 O_C38_A0_P3_out Link15
+4 CrossoverFilter2WayAlgDP1 I_C25_A0_P1_in Link25 O_C25_A0_P2_out Link14 O_C25_A0_P3_out Link13
+5 SingleCtrlMixer19401 I_C21_A0_P2_in Link14 I_C21_A0_P3_in Link13 O_C21_A0_P1_out Link34
+6 SingleCtrlMixer19402 I_C34_A0_P2_in Link16 I_C34_A0_P3_in Link15 O_C34_A0_P1_out Link35
+7 TwoChanXMixer1940Alg1 I_C110_A0_P1_in Link24 I_C110_A0_P2_in Link35 O_C110_A0_P3_out Link23
+8 TwoChanXMixer1940Alg5 I_C120_A0_P1_in Link34 I_C120_A0_P2_in Link26 O_C120_A0_P3_out Link20
+9 SuperPhatAlg1 I_C55_A0_P1_in Link35 I_C55_A0_P2_in Link34 O_C55_A0_P3_out Link19 O_C55_A0_P4_out Link21
+10 TwoChanXMixer1940Alg3 I_C66_A0_P1_in Link23 I_C66_A0_P2_in Link19 O_C66_A0_P3_out Link18
+11 TwoChanXMixer1940Alg4 I_C79_A0_P1_in Link21 I_C79_A0_P2_in Link20 O_C79_A0_P3_out Link17
+12 TwoChannelSingleDetectAlg_Hi_Res1 I_C13_A0_P1_in Link18 I_C13_A0_P2_in Link17 O_C13_A0_P3_out Link9 O_C13_A0_P4_out Link12
+13 monoDemux1940ns1 I_C258_A0_P1_in Link9 O_C258_A0_P2_out Link8 O_C258_A0_P3_out Link7
+14 monoDemux1940ns2 I_C564_A0_P1_in Link12 O_C564_A0_P2_out Link11 O_C564_A0_P3_out Link10
+15 SurroundAlg19401 I_C255_A0_P1_in Link8 O_C255_A0_P2_out Link2
+16 SurroundAlg19402 I_C270_A0_P1_in Link10 O_C270_A0_P2_out Link6
+17 SingleCtrlMixer19403 I_C229_A0_P2_in Link2 I_C229_A0_P3_in Link7 O_C229_A0_P1_out Link32
+18 SingleCtrlMixer19404 I_C235_A0_P2_in Link11 I_C235_A0_P3_in Link6 O_C235_A0_P1_out Link30
+19 TwoChanXMixer1940Alg2 I_C182_A0_P1_in Link30 I_C182_A0_P2_in Link31 O_C182_A0_P3_out Link29
+20 TwoChanXMixer1940Alg6 I_C196_A0_P1_in Link33 I_C196_A0_P2_in Link32 O_C196_A0_P3_out Link28
+21 CrossoverFilter2WayAlgDP3 I_C137_A0_P1_in Link28 O_C137_A0_P2_out Link3
+22 CrossoverFilter2WayAlgDP4 I_C144_A0_P1_in Link29 O_C144_A0_P2_out Link27
+23 DCBlockAlgDoublePrec1 I_C127_A0_P1_in Link3 O_C127_A0_P2_out Link0
+24 DCBlockAlgDoublePrec2 I_C134_A0_P1_in Link27 O_C134_A0_P2_out Link1
+25 ICSigma100Out1 I_C11_A0_P1_in Link0
+26 ICSigma100Out2 I_C60_A0_P1_in Link1
