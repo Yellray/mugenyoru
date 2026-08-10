@@ -513,7 +513,7 @@
     ]
   },
   "meta": {
-    "filename": "bt akg mod.kicad_pro",
+    "filename": "Mugen_Yoru_v1.0.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -667,18 +667,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "bt akg mod.kicad_sch",
-        "name": "bt akg mod",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "filename": "Mugen_Yoru_v1.0.kicad_sch",
+        "name": "Mugen_Yoru_v1.0",
+        "uuid": "1623e815-1ece-4b6e-ab4c-764eddcc031c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R19-20,C15",
     "variants": []
   },
   "sheets": [
     [
       "1623e815-1ece-4b6e-ab4c-764eddcc031c",
-      "Główny"
+      "Mugen_Yoru_v1.0"
     ]
   ],
   "text_variables": {},
