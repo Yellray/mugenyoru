@@ -14,13 +14,19 @@ Mugen Yoru is a Bluetooth receiver that receives audio wirelessly and passes it 
 
 ## v1.0
 
-Revision 1.0 was created to test the Bluetooth receiver. It contains the Bluetooth module itself and an op-amp circuit that converts the differential signal to a single-ended signal. The circuit is built on a custom flexible PCB wrapped around a cylindrical enclosure. The PCB contains the Bluetooth module, signal-conditioning circuitry, and several buttons arranged around the sides of the board. Two buttons located on the jack connector side are used to turn the device on and off, while the five buttons on the opposite side provide control over playback, track selection, and volume. The flexible PCB is mechanically supported by a 3D-printed frame. Inside the cylinder, there is a battery and a battery management system (BMS) responsible for monitoring and managing its state.
+Revision 1.0 was created to test the Bluetooth receiver. It contains the Bluetooth module itself and an op-amp circuit that converts the differential signal to a single-ended signal. The circuit is built on a custom flexible PCB wrapped around a 3D-printed cylindrical frame. Inside the cylinder is a battery and BMS module.
 
 <p align="center">
-  <img src="documentation\images\rev1.0_front.jpg" width="45%">
-  <img src="documentation\images\rev1.0_back.jpg" width="45%">
+  <img src="documentation\images\rev1.0_front.png" width="30%">
+  <img src="documentation\images\rev1.0_back.png" width="30%">
 </p>
 
-All in all, it performs well, but due to the limited supply voltage, the output is too weak to drive headphones properly, making the music barely audible. As a result, it can only deliver audio to other high-impedance devices, such as amplifiers.
+Two buttons located on the jack connector side are used to turn the device on and off, while the five buttons on the opposite side provide control over playback, track selection, and volume. 
+
+<p align="center">
+  <img src="documentation\images\rev1.0_buttons.png" width="50%">
+</p>
+
+All in all, it performs well, but due to the limited LM5532 supply voltage, the output is too weak to directly drive headphones, making the music barely audible. As a result, it can only deliver audio to other high-impedance devices, such as amplifiers.
 
 ---
