@@ -654,6 +654,14 @@
       "version": 1
     },
     "net_format_name": "",
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -672,13 +680,17 @@
         "uuid": "1623e815-1ece-4b6e-ab4c-764eddcc031c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R89,F1-2,C68,#PWR18",
     "variants": []
   },
   "sheets": [
     [
       "1623e815-1ece-4b6e-ab4c-764eddcc031c",
       "Mugen_Yoru_v2.0"
+    ],
+    [
+      "0241ad74-37b3-4f71-9b41-d078901b49a7",
+      "Differential opamp simulation"
     ]
   ],
   "text_variables": {},

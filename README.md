@@ -35,6 +35,7 @@ All in all, it performs well, but due to the limited LM5532 supply voltage, the 
 
 - add DSP
 - add support for headset buttons
+- add support for headset microphone
 - add phisical volume controll
 - add onboard BMS
 - deal with hissing noise
@@ -48,3 +49,4 @@ All in all, it performs well, but due to the limited LM5532 supply voltage, the 
 - maintain AVRCP data
 - add second audio output
 - add additional effect control (intensity for 3D audio or low freq)
+- add second onboard microphone

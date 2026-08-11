@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CSR8645") (type "KiCad") (uri "${KIPRJMOD}/libraries/LIB_CSR8645/CSR8645.kicad_sym") (options "") (descr ""))
+	(lib (name "REST") (type "KiCad") (uri "${KIPRJMOD}/libraries/LIB_REST/REST.kicad_sym") (options "") (descr ""))
+)
