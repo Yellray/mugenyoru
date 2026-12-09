@@ -12,22 +12,55 @@ Mugen Yoru is a Bluetooth receiver that receives audio wirelessly and passes it 
 
 ---
 
-## v1.0
+## Revision 1.0
 
-Revision 1.0 was created to test the Bluetooth receiver. It contains the Bluetooth module itself and an op-amp circuit that converts the differential signal to a single-ended signal. The circuit is built on a custom flexible PCB wrapped around a 3D-printed cylindrical frame. Inside the cylinder is a battery and BMS module.
+*Initial hardware prototype*
+
+Revision 1.0 was developed to evaluate the Bluetooth audio receiver and its associated analog circuitry.
+
+The prototype consists of:
+
+- A Bluetooth audio receiver module.
+- An LM5532-based op-amp circuit for differential-to-single-ended signal conversion.
+- A flexible PCB wrapped around a 3D-printed cylindrical frame.
+
+### Hardware
+
+The electronics are assembled on a flexible PCB designed to wrap around the cylindrical enclosure. The battery and BMS module are housed inside the structure.
+
+### Device Overview
 
 <p align="center">
-  <img src="documentation\images\rev1.0_front.png" width="30%">
-  <img src="documentation\images\rev1.0_back.png" width="30%">
+  <img src="documentation/images/rev1.0_front.png" width="20%" alt="Revision 1.0 front view">
+  <img src="documentation/images/rev1.0_back.png" width="20%" alt="Revision 1.0 rear view">
 </p>
-
-Two buttons located on the jack connector side are used to turn the device on and off, while the five buttons on the opposite side provide control over playback, track selection, and volume. 
 
 <p align="center">
-  <img src="documentation\images\rev1.0_buttons.png" width="50%">
+  <i>Front and rear views of the Revision 1.0 prototype.</i>
 </p>
 
-All in all, it performs well, but due to the limited LM5532 supply voltage, the output is too weak to directly drive headphones, making the music barely audible. As a result, it can only deliver audio to other high-impedance devices, such as amplifiers.
+### User Interface
+
+The device features seven physical buttons distributed across two sides of the enclosure.
+
+- **Power controls:** Two buttons located near the audio jack connector are used to control the device's power.
+- **Playback controls:** Five buttons on the opposite side provide playback, track selection, and volume control.
+
+<p align="center">
+  <img src="documentation/images/rev1.0_buttons.png" width="35%" alt="Revision 1.0 button layout">
+</p>
+
+<p align="center">
+  <i>Physical button arrangement.</i>
+</p>
+
+### Performance and Limitations
+
+The initial prototype successfully demonstrates Bluetooth audio reception and differential-to-single-ended signal conversion.
+
+However, testing revealed a limitation in the analog output stage. Due to the available supply voltage, the LM5532-based circuit cannot provide sufficient output level to directly drive headphones.
+
+As a result, the output is too weak for practical headphone use, although it can be used with external audio equipment, such as an amplifier.
 
 ---
 
